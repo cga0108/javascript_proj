@@ -1,0 +1,56 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #363b58;
+
+}
+
+.container1 {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 24px;
+    color: white;
+}
+
+.para {
+    text-align: center;
+    font-size: 18px;
+    color: white;
+}
+
+.para2 {
+    color: #bdbdd3;
+}
+
+.coin {
+    text-align: center;
+    
+}
+
+.shadow {
+   margin-left: 592px;
+}
+
+button {
+    color: white;
+    background-color: #4A90E2;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    text-align: center;
+    
+    border-radius: 8px;
+   
+}
+
+.grid {
+    display: grid;
+    margin-left: 603px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.coin img {
+  transition: transform 1s;
+}
+
